@@ -1,15 +1,14 @@
 import { Route, Routes } from "react-router";
-
-const Home = () => {
-  return <div>Home page</div>;
-};
+import HomePage from "./pages/Home";
 
 const App = () => {
   return (
-    <div>
-      <Routes>
-        <Route path="/" element={<Home />} />
-      </Routes>
+    <div className="min-h-screen">
+      <div className="mx-auto w-full lg:max-w-6xl">
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+        </Routes>
+      </div>
     </div>
   );
 };
