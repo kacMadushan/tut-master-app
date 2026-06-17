@@ -1,13 +1,17 @@
-import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
-import { BrowserRouter } from "react-router";
-import App from "./App";
-import "./styles/index.css";
+import { createRoot } from 'react-dom/client';
+import { BrowserRouter } from 'react-router';
+import App from './app/App';
 
-createRoot(document.getElementById("root")!).render(
-  <StrictMode>
+const container = document.getElementById('root');
+
+if (!container) {
+    throw new Error('');
+}
+
+const root = createRoot(container);
+
+root.render(
     <BrowserRouter>
-      <App />
-    </BrowserRouter>
-  </StrictMode>,
+        <App />
+    </BrowserRouter>,
 );
